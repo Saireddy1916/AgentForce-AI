@@ -1,0 +1,21 @@
+customer_id,customer_name,age,city,region,customer_type,total_orders,lifetime_value,satisfaction_score,status
+C001,Customer 01,28,Hyderabad,South,Premium,12,185000,5,Active
+C002,Customer 02,32,Delhi,North,Regular,8,95000,4,Active
+C003,Customer 03,25,Kolkata,East,Regular,5,28000,4,Active
+C004,Customer 04,40,Mumbai,West,Premium,15,220000,5,Active
+C005,Customer 05,29,Bangalore,South,Regular,7,42000,4,Active
+C006,Customer 06,35,Jaipur,North,Regular,4,18000,2,At Risk
+C007,Customer 07,27,Bhubaneswar,East,Premium,10,125000,5,Active
+C008,Customer 08,31,Pune,West,Regular,6,35000,4,Active
+C009,Customer 09,26,Chennai,South,Regular,8,48000,4,Active
+C010,Customer 10,45,Lucknow,North,Premium,18,285000,5,Active
+C011,Customer 11,34,Patna,East,Regular,3,55000,3,Active
+C012,Customer 12,30,Ahmedabad,West,Premium,11,150000,5,Active
+C013,Customer 13,23,Vijayawada,South,New,1,7500,4,Active
+C014,Customer 14,38,Chandigarh,North,Regular,5,45000,3,Active
+C015,Customer 15,42,Ranchi,East,Regular,4,25000,1,At Risk
+C016,Customer 16,33,Surat,West,Regular,6,32000,4,Active
+C017,Customer 17,24,Visakhapatnam,South,New,1,12000,5,Active
+C018,Customer 18,36,Noida,North,Premium,20,450000,5,Active
+C019,Customer 19,29,Guwahati,East,Premium,14,210000,4,Active
+C020,Customer 20,31,Nashik,West,Regular,3,15000,1,At Risk

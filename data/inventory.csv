@@ -1,0 +1,16 @@
+product_id,product_name,category,stock_quantity,reorder_level,unit_cost,selling_price,supplier,lead_time_days
+P001,Laptop,Electronics,8,15,42000,55000,Supplier A,7
+P002,Smartphone,Electronics,12,20,18000,25000,Supplier B,5
+P003,Headphones,Accessories,120,30,1200,2500,Supplier C,3
+P004,Monitor,Electronics,25,10,10500,15000,Supplier A,7
+P005,Keyboard,Accessories,85,20,900,1800,Supplier C,3
+P006,Mouse,Accessories,150,40,350,800,Supplier C,3
+P007,Tablet,Electronics,6,10,16000,22000,Supplier B,5
+P008,Smartwatch,Wearables,18,25,3000,5000,Supplier D,4
+P009,Webcam,Accessories,45,15,1800,3000,Supplier C,3
+P010,Speaker,Audio,32,10,2800,4500,Supplier D,4
+P011,Power Bank,Accessories,10,30,700,1500,Supplier C,3
+P012,SSD,Storage,9,15,4000,6000,Supplier E,6
+P013,Router,Networking,40,10,2200,3500,Supplier E,6
+P014,Microphone,Audio,22,10,2400,4000,Supplier D,4
+P015,Printer,Electronics,5,8,8500,12000,Supplier A,7

@@ -1,0 +1,31 @@
+order_id,date,customer_id,product_id,product,category,quantity,unit_price,revenue,region,status
+S001,2026-11-01,C001,P001,Laptop,Electronics,2,55000,110000,South,Completed
+S002,2026-11-01,C002,P002,Smartphone,Electronics,3,25000,75000,North,Completed
+S003,2026-11-02,C003,P003,Headphones,Accessories,5,2500,12500,East,Completed
+S004,2026-11-03,C004,P004,Monitor,Electronics,2,15000,30000,West,Completed
+S005,2026-11-04,C005,P005,Keyboard,Accessories,4,1800,7200,South,Completed
+S006,2026-11-05,C006,P006,Mouse,Accessories,6,800,4800,North,Completed
+S007,2026-11-06,C007,P007,Tablet,Electronics,2,22000,44000,East,Completed
+S008,2026-11-07,C008,P008,Smartwatch,Wearables,3,5000,15000,West,Completed
+S009,2026-11-08,C009,P009,Webcam,Accessories,4,3000,12000,South,Completed
+S010,2026-11-09,C010,P010,Speaker,Audio,2,4500,9000,North,Completed
+S011,2026-11-10,C011,P001,Laptop,Electronics,1,55000,55000,East,Completed
+S012,2026-11-11,C012,P002,Smartphone,Electronics,2,25000,50000,West,Completed
+S013,2026-11-12,C013,P011,Power Bank,Accessories,5,1500,7500,South,Completed
+S014,2026-11-13,C014,P012,SSD,Storage,3,6000,18000,North,Completed
+S015,2026-11-14,C015,P013,Router,Networking,2,3500,7000,East,Cancelled
+S016,2026-11-15,C016,P014,Microphone,Audio,2,4000,8000,West,Completed
+S017,2026-11-16,C017,P015,Printer,Electronics,1,12000,12000,South,Completed
+S018,2026-11-17,C018,P001,Laptop,Electronics,3,55000,165000,North,Completed
+S019,2026-11-18,C019,P002,Smartphone,Electronics,4,25000,100000,East,Completed
+S020,2026-11-19,C020,P003,Headphones,Accessories,6,2500,15000,West,Returned
+S021,2026-11-20,C001,P004,Monitor,Electronics,2,15000,30000,South,Completed
+S022,2026-11-21,C002,P005,Keyboard,Accessories,3,1800,5400,North,Completed
+S023,2026-11-22,C003,P006,Mouse,Accessories,5,800,4000,East,Completed
+S024,2026-11-23,C004,P007,Tablet,Electronics,1,22000,22000,West,Completed
+S025,2026-11-24,C005,P008,Smartwatch,Wearables,4,5000,20000,South,Completed
+S026,2026-11-25,C006,P009,Webcam,Accessories,2,3000,6000,North,Cancelled
+S027,2026-11-26,C007,P010,Speaker,Audio,3,4500,13500,East,Completed
+S028,2026-11-27,C008,P011,Power Bank,Accessories,8,1500,12000,West,Completed
+S029,2026-11-28,C009,P012,SSD,Storage,4,6000,24000,South,Completed
+S030,2026-11-30,C010,P001,Laptop,Electronics,2,55000,110000,North,Completed
